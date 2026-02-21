@@ -1,8 +1,9 @@
 {
   "expo": {
-    "name": "recipes",
+    "name": "מתכונים",
     "slug": "recipes",
     "version": "1.0.0",
+    "scheme": "recipes",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -25,6 +26,23 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "האפליקציה צריכה גישה לגלריה שלך כדי לבחור תמונות של מתכונים.",
+          "cameraPermission": "האפליקציה צריכה גישה למצלמה שלך כדי לצלם מתכונים."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "האפליקציה צריכה גישה למצלמה שלך כדי לצלם מתכונים."
+        }
+      ]
+    ]
   }
 }
